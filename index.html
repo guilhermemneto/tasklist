@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Lista de Tarefas</h1>
+
+    <input type="text" id="taskInput" placeholder="Digite uma tarefa" onkeydown="if(event.key==='Enter') addTask()">
+    
+    <button onclick="addTask()">Adicionar</button>
+    <button onclick="clearAll()">Limpar tudo</button>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">Todas</button>
+      <button onclick="filterTasks('active')">Ativas</button>
+      <button onclick="filterTasks('done')">Concluídas</button>
+    </div>
+
+    <p id="counter"></p>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
